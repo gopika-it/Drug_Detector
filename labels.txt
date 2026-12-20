@@ -1,0 +1,2 @@
+0 DRUG
+1 NOT DRUG
